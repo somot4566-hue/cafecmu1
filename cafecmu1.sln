@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cafecmu1.Module", "..\cafecmu1.Module\cafecmu1.Module.csproj", "{DDC57892-C498-E2D0-DEA7-A3237924AB36}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cafecmu1.Blazor.Server", "..\cafecmu1.Blazor.Server\cafecmu1.Blazor.Server.csproj", "{48FF2275-7840-024C-4411-3F448ECA9307}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		EasyTest|Any CPU = EasyTest|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DDC57892-C498-E2D0-DEA7-A3237924AB36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDC57892-C498-E2D0-DEA7-A3237924AB36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDC57892-C498-E2D0-DEA7-A3237924AB36}.EasyTest|Any CPU.ActiveCfg = EasyTest|Any CPU
+		{DDC57892-C498-E2D0-DEA7-A3237924AB36}.EasyTest|Any CPU.Build.0 = EasyTest|Any CPU
+		{DDC57892-C498-E2D0-DEA7-A3237924AB36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDC57892-C498-E2D0-DEA7-A3237924AB36}.Release|Any CPU.Build.0 = Release|Any CPU
+		{48FF2275-7840-024C-4411-3F448ECA9307}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48FF2275-7840-024C-4411-3F448ECA9307}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48FF2275-7840-024C-4411-3F448ECA9307}.EasyTest|Any CPU.ActiveCfg = EasyTest|Any CPU
+		{48FF2275-7840-024C-4411-3F448ECA9307}.EasyTest|Any CPU.Build.0 = EasyTest|Any CPU
+		{48FF2275-7840-024C-4411-3F448ECA9307}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48FF2275-7840-024C-4411-3F448ECA9307}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
